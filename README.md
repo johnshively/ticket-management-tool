@@ -38,13 +38,17 @@ The first run has nothing to compare against, so it saves a baseline to
 - low stock (a tier dropping to 20 or fewer tickets left)
 - tiers removed from an event that is still listed
 
+Once a day, the first run at or after 9am UK time also posts a 💓 check-in
+message, so you'll notice if the scheduled runs stop. The date of the last
+one is stored in `state/last_heartbeat.txt`.
+
 Set `DISCORD_WEBHOOK_URL` to post alerts to Discord. If it isn't set,
 the alerts are printed instead.
 
 ### Scheduled runs (GitHub Actions)
 
 `.github/workflows/monitor.yml` runs `main.py` every 30 minutes and commits
-`state/snapshot.json` back to the repo so the next run can compare against it.
+`state/` (the snapshot and the heartbeat date) back to the repo so the next run can compare against it.
 Setup:
 
 1. In Discord: Channel settings → Integrations → Webhooks → New Webhook → copy URL.
@@ -69,6 +73,7 @@ Example parser row:
 | `parser.py` | Builds id → attributes lookups from `included` and flattens Ministry of Sound events into one row per ticket tier. |
 | `store.py` | Loads/saves `state/snapshot.json`. |
 | `diff.py` | Compares two snapshots and turns each change into an alert line. |
+| `heartbeat.py` | Decides when the daily check-in is due and builds its message. |
 | `notify.py` | Posts alert lines to a Discord webhook. |
 | `test_diff.py` | Unit tests for the diff and message chunking. |
 | `fixtures/` | Saved sample API responses for offline testing (not tracked by git). |

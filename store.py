@@ -29,3 +29,18 @@ def save_snapshot(rows, path=SNAPSHOT_PATH):
     with path.open("w") as f:
         json.dump(saved, f, indent=2, ensure_ascii=False)
         f.write("\n")
+
+
+HEARTBEAT_PATH = Path(__file__).parent / "state" / "last_heartbeat.txt"
+
+
+def load_last_heartbeat(path=HEARTBEAT_PATH):
+    """Return the date (YYYY-MM-DD) of the last heartbeat, or None."""
+    if not path.exists():
+        return None
+    return path.read_text().strip() or None
+
+
+def save_last_heartbeat(date_str, path=HEARTBEAT_PATH):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(date_str + "\n")

@@ -2,6 +2,8 @@ import unittest
 
 from diff import describe, diff_snapshots
 from notify import chunk_lines
+from datetime import datetime
+from heartbeat import UK, heartbeat_due, heartbeat_message
 
 
 def row(ticket_id="t1", event_id="e1", **overrides):
@@ -68,6 +70,21 @@ class ChunkTests(unittest.TestCase):
         chunks = chunk_lines(["x" * 30] * 10, limit=100)
         self.assertTrue(all(len(c) <= 100 for c in chunks))
         self.assertEqual("\n".join(chunks).count("x"), 300)
+
+
+class HeartbeatTests(unittest.TestCase):
+    def test_due_after_nine_once_per_day(self):
+        morning = datetime(2026, 12, 13, 9, 5, tzinfo=UK)
+        self.assertTrue(heartbeat_due(None, morning))
+        self.assertTrue(heartbeat_due("2026-12-12", morning))
+        self.assertFalse(heartbeat_due("2026-12-13", morning))
+
+    def test_not_due_before_nine(self):
+        self.assertFalse(heartbeat_due("2026-12-12", datetime(2026, 12, 13, 8, 59, tzinfo=UK)))
+
+    def test_message_counts(self):
+        msg = heartbeat_message([row(), row("t2"), row("t3", "e2", status="sold_out")])
+        self.assertIn("2 events, 3 ticket tiers (2 on sale)", msg)
 
 
 if __name__ == "__main__":

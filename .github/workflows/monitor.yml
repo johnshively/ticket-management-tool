@@ -6,7 +6,7 @@ on:
   workflow_dispatch:         # lets you trigger a run by hand from the Actions tab
 
 permissions:
-  contents: write  # needed to commit state/snapshot.json back
+  contents: write  # needed to commit state/ (snapshot + heartbeat date) back
 
 concurrency:
   group: ticket-monitor
@@ -34,6 +34,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/snapshot.json
+          git add state/
           git diff --cached --quiet || git commit -m "Update ticket snapshot"
           git push

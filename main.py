@@ -1,13 +1,15 @@
 """Run one monitoring pass: fetch, parse, compare to last run, alert, save."""
 import argparse
 import json
+from datetime import datetime
 from pathlib import Path
 
 from diff import describe, diff_snapshots
 from fetch import fetch_events
+from heartbeat import UK, heartbeat_due, heartbeat_message
 from notify import send_alerts
 from parser import parse_events
-from store import load_snapshot, save_snapshot
+from store import load_last_heartbeat, load_snapshot, save_last_heartbeat, save_snapshot
 
 
 def main():
@@ -38,8 +40,15 @@ def main():
         print("\n".join(lines))
         return
 
+    now = datetime.now(UK)
+    send_heartbeat = heartbeat_due(load_last_heartbeat(), now)
+    if send_heartbeat:
+        lines.append(heartbeat_message(rows))
+
     send_alerts(lines)
     save_snapshot(rows)
+    if send_heartbeat:
+        save_last_heartbeat(now.date().isoformat())
 
 
 if __name__ == "__main__":
