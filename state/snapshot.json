@@ -1,5 +1,5 @@
 {
-  "taken_at": "2026-12-12T21:51:10Z",
+  "taken_at": "2026-12-13T09:24:38Z",
   "rows": [
     {
       "ticket_id": "134cfc85-d5b1-4b83-b3d1-673c86193ef0",
@@ -82,8 +82,8 @@
       "tier_name": "VIP Table (£170 Package) (Includes 5 Tickets!) (Please Read)",
       "price_pence": 17000,
       "fee_pence": 1700,
-      "status": "available",
-      "amount_available": 1
+      "status": "sold_out",
+      "amount_available": 0
     },
     {
       "ticket_id": "5fd7a51c-24c0-40ae-a39d-2c1423978d65",
