@@ -1,5 +1,5 @@
 {
-  "taken_at": "2026-12-16T06:17:02Z",
+  "taken_at": "2026-12-16T17:27:46Z",
   "rows": [
     {
       "ticket_id": "226063f6-e990-47ea-9ac3-61f668618c41",
@@ -58,8 +58,8 @@
       "tier_name": "LATE ENTRY TICKET (VALID AFTER 1AM ONLY) (WILL NOT SCAN BEFORE / YOU CANT QUEUE BEFORE)",
       "price_pence": 500,
       "fee_pence": 100,
-      "status": "available",
-      "amount_available": 5
+      "status": "sold_out",
+      "amount_available": 0
     },
     {
       "ticket_id": "5627f1fb-56ef-48ae-ab19-f6fa4a70c82c",
