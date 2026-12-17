@@ -1,5 +1,5 @@
 {
-  "taken_at": "2026-12-17T16:46:53Z",
+  "taken_at": "2026-12-17T20:53:48Z",
   "rows": [
     {
       "ticket_id": "226063f6-e990-47ea-9ac3-61f668618c41",
@@ -23,7 +23,7 @@
       "price_pence": 1500,
       "fee_pence": 150,
       "status": "available",
-      "amount_available": 6
+      "amount_available": 4
     },
     {
       "ticket_id": "40e95784-6e0c-463c-ae2a-16bb7f067648",
@@ -95,7 +95,7 @@
       "price_pence": 14000,
       "fee_pence": 1400,
       "status": "available",
-      "amount_available": 3
+      "amount_available": 2
     },
     {
       "ticket_id": "7ceb45ae-a0d6-4e76-b567-9df079126703",
