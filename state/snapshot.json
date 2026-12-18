@@ -1,5 +1,5 @@
 {
-  "taken_at": "2026-12-18T05:42:49Z",
+  "taken_at": "2026-12-18T11:52:02Z",
   "rows": [
     {
       "ticket_id": "226063f6-e990-47ea-9ac3-61f668618c41",
@@ -298,8 +298,8 @@
       "tier_name": "Standard Tickets ",
       "price_pence": 500,
       "fee_pence": 100,
-      "status": "available",
-      "amount_available": 3
+      "status": "sold_out",
+      "amount_available": 0
     },
     {
       "ticket_id": "6a3873b1-1b1c-4022-92cf-6a78bc1ff593",
