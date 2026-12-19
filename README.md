@@ -106,15 +106,3 @@ Each row is one ticket tier of one event:
 - The feed includes co-promoted events at other venues (Scala, Phonox,
   Infernos, etc.), so events are filtered by their location.
 
-## Roadmap
-
-- [x] Fetch events from the API
-- [x] Parse events into ticket rows
-- [x] Filter to Ministry of Sound events by venue
-- [x] Follow pagination to fetch every page
-- [x] Store snapshots and compare each run to the last (new events, price
-      changes, sell-outs)
-- [x] Alerts via Discord webhook
-- [x] Scheduled runs via GitHub Actions (state committed back to the repo)
-- [x] Keep the polling rate polite (2s between pages, every 30 minutes)
-- [ ] Check TicketSwap's resale price cap and Fatsoma's transfer terms
