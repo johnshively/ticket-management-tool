@@ -1,5 +1,5 @@
 {
-  "taken_at": "2026-12-19T22:42:34Z",
+  "taken_at": "2026-12-20T01:37:43Z",
   "rows": [
     {
       "ticket_id": "226063f6-e990-47ea-9ac3-61f668618c41",
@@ -12,6 +12,18 @@
       "fee_pence": 100,
       "status": "sold_out",
       "amount_available": 0
+    },
+    {
+      "ticket_id": "233c2340-cd1a-41d2-b28b-5e5b931f68a9",
+      "event_id": "8823bf42-a674-4979-bafd-bbd7160568a1",
+      "event_name": "Milkshake, Ministry of Sound | London's Biggest Student Night 🎁 December 22nd 2026 🌍 ",
+      "starts_at": "2026-12-22T22:00:00+00:00",
+      "venue": "Ministry of Sound",
+      "tier_name": "EARLY ENTRY TICKET (VALID BEFORE 11PM ONLY NO EXCEPTIONS!)",
+      "price_pence": 1000,
+      "fee_pence": 100,
+      "status": "available",
+      "amount_available": 6
     },
     {
       "ticket_id": "244a5124-aec5-4b18-9015-9fb6d04d5969",
