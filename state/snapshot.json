@@ -1,5 +1,5 @@
 {
-  "taken_at": "2026-12-21T16:30:28Z",
+  "taken_at": "2026-12-21T23:13:15Z",
   "rows": [
     {
       "ticket_id": "226063f6-e990-47ea-9ac3-61f668618c41",
@@ -83,7 +83,7 @@
       "price_pence": 20000,
       "fee_pence": 2000,
       "status": "available",
-      "amount_available": 2
+      "amount_available": 1
     },
     {
       "ticket_id": "5d2522b3-dcf3-4e45-a4fc-956401f03c48",
