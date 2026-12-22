@@ -1,5 +1,5 @@
 {
-  "taken_at": "2026-12-22T18:39:38Z",
+  "taken_at": "2026-12-22T23:38:19Z",
   "rows": [
     {
       "ticket_id": "226063f6-e990-47ea-9ac3-61f668618c41",
@@ -10,7 +10,7 @@
       "tier_name": "Early Bird Tickets",
       "price_pence": 400,
       "fee_pence": 100,
-      "status": "sold_out",
+      "status": "completed",
       "amount_available": 0
     },
     {
@@ -22,8 +22,8 @@
       "tier_name": "EARLY ENTRY TICKET (VALID BEFORE 11PM ONLY NO EXCEPTIONS!)",
       "price_pence": 1000,
       "fee_pence": 100,
-      "status": "available",
-      "amount_available": 1
+      "status": "completed",
+      "amount_available": 0
     },
     {
       "ticket_id": "244a5124-aec5-4b18-9015-9fb6d04d5969",
@@ -34,7 +34,7 @@
       "tier_name": "Final VIP / Queue Jump Tickets",
       "price_pence": 1500,
       "fee_pence": 150,
-      "status": "sold_out",
+      "status": "completed",
       "amount_available": 0
     },
     {
@@ -46,7 +46,7 @@
       "tier_name": "Standard Tickets (4th Release)",
       "price_pence": 1250,
       "fee_pence": 125,
-      "status": "sold_out",
+      "status": "completed",
       "amount_available": 0
     },
     {
@@ -58,7 +58,7 @@
       "tier_name": "LATE ENTRY TICKET (VALID AFTER 1AM ONLY) (WILL NOT SCAN BEFORE / YOU CANT QUEUE BEFORE)",
       "price_pence": 800,
       "fee_pence": 100,
-      "status": "sold_out",
+      "status": "completed",
       "amount_available": 0
     },
     {
@@ -70,7 +70,7 @@
       "tier_name": "LATE ENTRY TICKET (VALID AFTER 1AM ONLY) (WILL NOT SCAN BEFORE / YOU CANT QUEUE BEFORE)",
       "price_pence": 500,
       "fee_pence": 100,
-      "status": "sold_out",
+      "status": "completed",
       "amount_available": 0
     },
     {
@@ -82,7 +82,7 @@
       "tier_name": "VIP Table (£200 Package) (Includes 5 Tickets!) (Please Read)",
       "price_pence": 20000,
       "fee_pence": 2000,
-      "status": "sold_out",
+      "status": "completed",
       "amount_available": 0
     },
     {
@@ -94,7 +94,7 @@
       "tier_name": "Last 20 VIP Tickets",
       "price_pence": 2000,
       "fee_pence": 200,
-      "status": "sold_out",
+      "status": "completed",
       "amount_available": 0
     },
     {
@@ -106,7 +106,7 @@
       "tier_name": "VIP Table (£140 Package) (Includes 5 Tickets!) (Please Read)",
       "price_pence": 14000,
       "fee_pence": 1400,
-      "status": "sold_out",
+      "status": "completed",
       "amount_available": 0
     },
     {
@@ -118,7 +118,7 @@
       "tier_name": "VIP Table (£170 Package) (Includes 5 Tickets!) (Please Read)",
       "price_pence": 17000,
       "fee_pence": 1700,
-      "status": "sold_out",
+      "status": "completed",
       "amount_available": 0
     },
     {
@@ -130,7 +130,7 @@
       "tier_name": "EARLY ENTRY TICKET (VALID BEFORE 11PM ONLY NO EXCEPTIONS!)",
       "price_pence": 300,
       "fee_pence": 100,
-      "status": "sold_out",
+      "status": "completed",
       "amount_available": 0
     },
     {
@@ -142,7 +142,7 @@
       "tier_name": "Standard Tickets (3rd Release) ",
       "price_pence": 1000,
       "fee_pence": 100,
-      "status": "sold_out",
+      "status": "completed",
       "amount_available": 0
     },
     {
@@ -154,7 +154,7 @@
       "tier_name": "Early Bird VIP / Queue Jump Tickets",
       "price_pence": 800,
       "fee_pence": 100,
-      "status": "sold_out",
+      "status": "completed",
       "amount_available": 0
     },
     {
@@ -166,7 +166,7 @@
       "tier_name": "VIP / Queue Jump Tickets",
       "price_pence": 1000,
       "fee_pence": 100,
-      "status": "sold_out",
+      "status": "completed",
       "amount_available": 0
     },
     {
@@ -178,7 +178,7 @@
       "tier_name": "Standard Tickets ",
       "price_pence": 500,
       "fee_pence": 100,
-      "status": "sold_out",
+      "status": "completed",
       "amount_available": 0
     },
     {
@@ -190,8 +190,8 @@
       "tier_name": "Standard Tickets Final Release",
       "price_pence": 1500,
       "fee_pence": 150,
-      "status": "available",
-      "amount_available": 6
+      "status": "completed",
+      "amount_available": 0
     },
     {
       "ticket_id": "ea301379-c6fd-4374-98a2-b6dde2eab7aa",
@@ -202,7 +202,7 @@
       "tier_name": "Standard Tickets (2nd Release)",
       "price_pence": 700,
       "fee_pence": 100,
-      "status": "sold_out",
+      "status": "completed",
       "amount_available": 0
     },
     {
@@ -214,7 +214,7 @@
       "tier_name": "EARLY ENTRY TICKET (VALID BEFORE 11PM ONLY NO EXCEPTIONS!)",
       "price_pence": 500,
       "fee_pence": 100,
-      "status": "sold_out",
+      "status": "completed",
       "amount_available": 0
     },
     {
@@ -370,8 +370,8 @@
       "tier_name": "Early Bird Tickets",
       "price_pence": 400,
       "fee_pence": 100,
-      "status": "sold_out",
-      "amount_available": 0
+      "status": "available",
+      "amount_available": 3
     },
     {
       "ticket_id": "a260f6ee-3b9c-414b-b8a1-20b11d90cd42",
