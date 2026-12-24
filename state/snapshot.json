@@ -1,5 +1,5 @@
 {
-  "taken_at": "2026-12-24T04:31:35Z",
+  "taken_at": "2026-12-24T12:03:55Z",
   "rows": [
     {
       "ticket_id": "1229c8d1-ed78-46b1-b898-5fa1d172d65f",
@@ -47,7 +47,7 @@
       "price_pence": 800,
       "fee_pence": 100,
       "status": "available",
-      "amount_available": 3
+      "amount_available": 1
     },
     {
       "ticket_id": "218d680a-00e2-463b-a50e-9b83fd8892ca",
@@ -682,8 +682,8 @@
       "tier_name": "VIP / Queue Jump Tickets",
       "price_pence": 1000,
       "fee_pence": 100,
-      "status": "available",
-      "amount_available": 3
+      "status": "sold_out",
+      "amount_available": 0
     },
     {
       "ticket_id": "686932ba-34bc-4389-b6b0-e80c8a8e2b56",
@@ -1055,7 +1055,7 @@
       "price_pence": 15000,
       "fee_pence": 1300,
       "status": "available",
-      "amount_available": 3
+      "amount_available": 2
     },
     {
       "ticket_id": "bebe5282-dc8d-4a5f-ae22-8e4b14d24cd2",
@@ -1078,8 +1078,8 @@
       "tier_name": "VIP Queue Jump Tickets",
       "price_pence": 1500,
       "fee_pence": 150,
-      "status": "available",
-      "amount_available": 7
+      "status": "sold_out",
+      "amount_available": 0
     },
     {
       "ticket_id": "f508743a-ab8b-4b14-be8f-51d7a24de0d2",
