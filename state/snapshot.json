@@ -1,5 +1,5 @@
 {
-  "taken_at": "2026-12-25T04:10:42Z",
+  "taken_at": "2026-12-25T11:42:25Z",
   "rows": [
     {
       "ticket_id": "1229c8d1-ed78-46b1-b898-5fa1d172d65f",
@@ -166,8 +166,8 @@
       "tier_name": "Standard Tickets (2nd Release)",
       "price_pence": 700,
       "fee_pence": 100,
-      "status": "available",
-      "amount_available": 5
+      "status": "sold_out",
+      "amount_available": 0
     },
     {
       "ticket_id": "a881921c-5ffb-43b7-9097-30342d9a5a54",
@@ -239,7 +239,7 @@
       "price_pence": 800,
       "fee_pence": 100,
       "status": "available",
-      "amount_available": 3
+      "amount_available": 1
     },
     {
       "ticket_id": "15261452-614e-4f7a-966a-b461bfa8eb2b",
