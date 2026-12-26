@@ -1,5 +1,5 @@
 {
-  "taken_at": "2026-12-26T16:34:50Z",
+  "taken_at": "2026-12-26T20:36:40Z",
   "rows": [
     {
       "ticket_id": "1229c8d1-ed78-46b1-b898-5fa1d172d65f",
@@ -10,8 +10,8 @@
       "tier_name": "Early Entry Ticket (LAST ENTRY 11PM)",
       "price_pence": 1000,
       "fee_pence": 100,
-      "status": "available",
-      "amount_available": 7
+      "status": "sold_out",
+      "amount_available": 0
     },
     {
       "ticket_id": "94086aaf-2eef-48f2-8f3c-30f04ad4e088",
@@ -322,8 +322,8 @@
       "tier_name": "Standard Tickets ",
       "price_pence": 500,
       "fee_pence": 100,
-      "status": "available",
-      "amount_available": 3
+      "status": "sold_out",
+      "amount_available": 0
     },
     {
       "ticket_id": "68d03455-4e24-4d9e-8d8c-46480ec18316",
@@ -526,8 +526,8 @@
       "tier_name": "Standard Tickets (2nd Release)",
       "price_pence": 700,
       "fee_pence": 100,
-      "status": "available",
-      "amount_available": 5
+      "status": "sold_out",
+      "amount_available": 0
     },
     {
       "ticket_id": "792c8030-2039-4175-867c-4862b8629468",
