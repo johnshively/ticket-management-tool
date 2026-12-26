@@ -1,5 +1,5 @@
 {
-  "taken_at": "2026-12-26T10:26:59Z",
+  "taken_at": "2026-12-26T16:34:50Z",
   "rows": [
     {
       "ticket_id": "1229c8d1-ed78-46b1-b898-5fa1d172d65f",
@@ -22,8 +22,8 @@
       "tier_name": "Anytime Entry (LAST ENTRY 3AM)",
       "price_pence": 1500,
       "fee_pence": 150,
-      "status": "available",
-      "amount_available": 7
+      "status": "sold_out",
+      "amount_available": 0
     },
     {
       "ticket_id": "a000e0dd-b2bb-4a40-b922-8e19062afb28",
