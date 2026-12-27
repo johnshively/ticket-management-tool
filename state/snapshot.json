@@ -1,42 +1,6 @@
 {
-  "taken_at": "2026-12-27T00:17:47Z",
+  "taken_at": "2026-12-27T06:14:42Z",
   "rows": [
-    {
-      "ticket_id": "1229c8d1-ed78-46b1-b898-5fa1d172d65f",
-      "event_id": "21859baa-de4b-4485-8f8a-a487f2211e44",
-      "event_name": "SMOOVE - Ministry of Sound London | Boxing Day : MAK 10, Cass, Rampage + MORE",
-      "starts_at": "2026-12-26T22:30:00+00:00",
-      "venue": "Ministry of Sound",
-      "tier_name": "Early Entry Ticket (LAST ENTRY 11PM)",
-      "price_pence": 1000,
-      "fee_pence": 100,
-      "status": "completed",
-      "amount_available": 0
-    },
-    {
-      "ticket_id": "94086aaf-2eef-48f2-8f3c-30f04ad4e088",
-      "event_id": "21859baa-de4b-4485-8f8a-a487f2211e44",
-      "event_name": "SMOOVE - Ministry of Sound London | Boxing Day : MAK 10, Cass, Rampage + MORE",
-      "starts_at": "2026-12-26T22:30:00+00:00",
-      "venue": "Ministry of Sound",
-      "tier_name": "Anytime Entry (LAST ENTRY 3AM)",
-      "price_pence": 1500,
-      "fee_pence": 150,
-      "status": "completed",
-      "amount_available": 0
-    },
-    {
-      "ticket_id": "a000e0dd-b2bb-4a40-b922-8e19062afb28",
-      "event_id": "21859baa-de4b-4485-8f8a-a487f2211e44",
-      "event_name": "SMOOVE - Ministry of Sound London | Boxing Day : MAK 10, Cass, Rampage + MORE",
-      "starts_at": "2026-12-26T22:30:00+00:00",
-      "venue": "Ministry of Sound",
-      "tier_name": "VIP Access & Queue Jump Ticket",
-      "price_pence": 3000,
-      "fee_pence": 300,
-      "status": "completed",
-      "amount_available": 0
-    },
     {
       "ticket_id": "2005e59f-a4f5-414f-9f9e-757d1be4c83c",
       "event_id": "24a3c5e3-249d-475d-8f94-f2aac0d6e931",
