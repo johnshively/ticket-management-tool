@@ -1,5 +1,5 @@
 {
-  "taken_at": "2026-12-26T20:36:40Z",
+  "taken_at": "2026-12-27T00:17:47Z",
   "rows": [
     {
       "ticket_id": "1229c8d1-ed78-46b1-b898-5fa1d172d65f",
@@ -10,7 +10,7 @@
       "tier_name": "Early Entry Ticket (LAST ENTRY 11PM)",
       "price_pence": 1000,
       "fee_pence": 100,
-      "status": "sold_out",
+      "status": "completed",
       "amount_available": 0
     },
     {
@@ -22,7 +22,7 @@
       "tier_name": "Anytime Entry (LAST ENTRY 3AM)",
       "price_pence": 1500,
       "fee_pence": 150,
-      "status": "sold_out",
+      "status": "completed",
       "amount_available": 0
     },
     {
@@ -34,8 +34,8 @@
       "tier_name": "VIP Access & Queue Jump Ticket",
       "price_pence": 3000,
       "fee_pence": 300,
-      "status": "available",
-      "amount_available": 7
+      "status": "completed",
+      "amount_available": 0
     },
     {
       "ticket_id": "2005e59f-a4f5-414f-9f9e-757d1be4c83c",
