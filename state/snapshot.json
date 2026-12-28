@@ -1,5 +1,5 @@
 {
-  "taken_at": "2026-12-28T10:43:48Z",
+  "taken_at": "2026-12-28T21:18:34Z",
   "rows": [
     {
       "ticket_id": "2005e59f-a4f5-414f-9f9e-757d1be4c83c",
@@ -34,8 +34,8 @@
       "tier_name": "VIP / Queue Jump Tickets",
       "price_pence": 1000,
       "fee_pence": 100,
-      "status": "available",
-      "amount_available": 8
+      "status": "sold_out",
+      "amount_available": 0
     },
     {
       "ticket_id": "5286d42e-7f0e-43da-9d26-e4693708cfc3",
