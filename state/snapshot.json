@@ -1,5 +1,5 @@
 {
-  "taken_at": "2026-12-29T11:55:29Z",
+  "taken_at": "2026-12-29T19:31:22Z",
   "rows": [
     {
       "ticket_id": "2005e59f-a4f5-414f-9f9e-757d1be4c83c",
@@ -983,7 +983,7 @@
       "price_pence": 1700,
       "fee_pence": 170,
       "status": "available",
-      "amount_available": 6
+      "amount_available": 5
     },
     {
       "ticket_id": "279488c2-a728-43fc-bf7d-263f2bb493b3",
@@ -994,8 +994,8 @@
       "tier_name": "Pancake Day Tickets - First 1000 🥞",
       "price_pence": 500,
       "fee_pence": 100,
-      "status": "available",
-      "amount_available": 3
+      "status": "sold_out",
+      "amount_available": 0
     },
     {
       "ticket_id": "4ef2862d-f5b1-4680-97f6-5897b0b1b95e",
