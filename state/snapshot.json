@@ -1,5 +1,5 @@
 {
-  "taken_at": "2026-12-31T18:00:00Z",
+  "taken_at": "2026-12-31T23:20:32Z",
   "rows": [
     {
       "ticket_id": "2005e59f-a4f5-414f-9f9e-757d1be4c83c",
@@ -82,8 +82,8 @@
       "tier_name": "Standard Tickets (3rd Release) ",
       "price_pence": 1000,
       "fee_pence": 120,
-      "status": "available",
-      "amount_available": 2
+      "status": "sold_out",
+      "amount_available": 0
     },
     {
       "ticket_id": "7a69baa9-ab70-4639-b31f-472d9f873202",
